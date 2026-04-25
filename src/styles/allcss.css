@@ -1,0 +1,376 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+/*rightsection*/
+.rightsec {
+  flex: 1;
+  display: flex;
+ 
+  flex-direction: column;
+}
+
+
+/*sidebar*/
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 220px;
+ 
+  background: #0b1f3a; /* deep navy */
+  color: #fff;
+  padding: 20px 15px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Menu list */
+.sidebar ul {
+  list-style: none;
+  margin: 20px;
+  padding: 0px;
+}
+
+/* Menu items */
+.sidebar li {
+  padding: 12px 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.sidebar li:hover {
+  background: rgba(255, 255, 255, 0.1);
+  opacity: 1;
+}
+
+/* Active item (like "Cards" selected) */
+.sidebar .active {
+  background: #00bcd4;
+  color: white;
+  opacity: 1;
+}
+
+.logout{
+ margin-top: auto;
+ display: flex;
+ align-items: center;
+ margin-right: 140px;
+ padding-right: 20px;
+}
+
+
+/* == navbar == */
+.navbar{
+  height: 60px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+flex-shrink: 0; 
+  padding: 0 20px;
+}
+
+/* main */
+.mainwindow{
+  flex: 1;
+  background: #f5f7fb;
+  padding: 20px;
+}
+.main-container{
+    background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.breadcrumb{
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 15px;
+}
+.breadcrumb span {
+  color: #454c4d;
+}
+
+/*Top panel */
+.Top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #e5e5e5;
+ 
+}
+/* Add Card button */
+.addbutn {
+  background: #00bcd4;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.addbutn:hover {
+  opacity: 0.9;
+}
+.tabs {
+  display: flex;
+  gap: 20px;
+}
+
+.tabs p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+  padding-bottom: 5px;
+}
+
+/* Active tab (you add class manually) */
+.tabs .active {
+  color: #00bcd4;
+  border-bottom: 2px solid #00bcd4;
+  font-weight: 500;
+}
+
+/*Input Form*/
+.form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.4);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Main content div*/
+.content{
+  display: flex;
+  gap:20px;
+  width: 100%;
+  
+}
+
+
+/*list panel*/
+.list-panel {
+  width: 40%;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.section {
+  margin-bottom: 20px;
+}
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+}
+.transaction {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.row1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title {
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0;
+}
+.amount {
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0;
+}
+.date {
+  font-size: 11px;
+  color: #888;
+  margin: 4px 0 0;
+}
+.status {
+  font-size: 11px;
+  color: #888;
+  margin: 2px 0 0;
+}
+.status {
+  font-size: 11px;
+  color: #888;
+  margin: 2px 0 0;
+}
+.transaction:last-child {
+  border-bottom: none;
+}
+
+
+
+/* card panel*/
+.card-panel {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  min-width: 0; 
+}
+.card-wrapper {
+  display: flex;
+  width: 70%;
+   min-width: 0; 
+  flex-direction: column;
+  /* same as card width */
+}
+
+/* 🔥 KEY FIX */
+.show-card {
+  align-self: flex-end;   /* push to right */
+  font-size: 12px;
+  color: #00bcd4;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.card-ui {
+  width:100%;
+  height: 190px;
+  border-radius: 15px;
+  padding: 20px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  position: relative;
+}
+.bank {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  text-transform: uppercase;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 40px;
+}
+.number {
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+.bottom {
+  display: flex;
+  justify-content: space-between;
+}
+
+.label {
+  font-size: 15px;
+  opacity: 0.7;
+}
+.lb1{
+  margin-top: 40px;
+}
+
+/* The 2x2 Grid Container */
+.actions-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Creates two equal columns */
+  
+  background-color: #edf3f6; /* Light bluish background from image */
+  padding: 6px;
+  border-radius: 15px;
+ 
+}
+
+/* Individual wrapper for button + text */
+.action-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 70px; /* Ensures consistent spacing */
+}
+
+/* The Circular Button */
+.circle-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background-color: #00bcd4; /* That specific cyan/teal color */
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.circle-btn:hover {
+  background-color: #0097a7;
+  transform: scale(1.05);
+}
+
+/* Text Label Styling */
+.action-item span {
+  font-size: 10px;
+  color: #666;
+  text-align: center;
+  font-weight: 500;
+  line-height: 1.2;
+}
+.card-wrapper .active{color: #00bcd4;
+  border-bottom: 2px solid #00bcd4;
+  font-weight: 500;
+  text-transform: uppercase;
+margin-bottom: 5px;}
